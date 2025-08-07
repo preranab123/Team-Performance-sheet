@@ -36,8 +36,8 @@ function createChart() {
             datasets: [{
                 label: 'Tasks Completed',
                 data: teamData.map(member => member.tasks),
-                backgroundColor: 'rgba(54, 162, 235, 0.8)',
-                borderColor: 'rgba(54, 162, 235, 1)',
+                backgroundColor: 'rgba(40, 167, 69, 0.8)',
+                borderColor: 'rgba(40, 167, 69, 1)',
                 borderWidth: 1
             }]
         },
